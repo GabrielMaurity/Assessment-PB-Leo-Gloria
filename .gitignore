@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+dados/
+resultados/
+historico.txt
+resultado.txt
+consultas.txt
+*.db
+
+# dados de teste do professor devem ir para o repositorio
+!**/testes_professor/**/historico.txt
+!**/testes_professor/**/consultas.txt
+
+# instrucoes locais do assistente
+CLAUDE.md
